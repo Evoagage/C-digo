@@ -1,0 +1,142 @@
+/* Variables y Reset */
+:root {
+    --primary-color: #27ae60;
+    --secondary-color: #2c3e50;
+    --bg-light: #f8f9fa;
+    --text-color: #333;
+    --font-main: 'Segoe UI', system-ui, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-main);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Tipografía general */
+h1, h2, h3, h4 {
+    color: var(--secondary-color);
+    margin-bottom: 15px;
+}
+
+h3 {
+    font-size: 2.2rem;
+    border-bottom: 3px solid var(--primary-color);
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+p {
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+}
+
+/* Utilidades */
+.mt-2 { margin-top: 2rem; }
+.text-center { text-align: center; }
+.bg-light { background-color: var(--bg-light); }
+.highlight { 
+    background-color: #e8f8f5; 
+    padding: 15px; 
+    border-left: 4px solid var(--primary-color);
+    border-radius: 4px;
+}
+
+/* Layout Grid */
+.grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+@media (max-width: 768px) {
+    .grid-2 { grid-template-columns: 1fr; }
+}
+
+/* Secciones */
+.section {
+    padding: 80px 0;
+}
+
+/* Header / Portada */
+.hero {
+    background-color: var(--secondary-color);
+    color: white;
+    padding: 100px 0;
+    text-align: center;
+}
+
+.hero h1, .hero h2, .hero h4 {
+    color: white;
+}
+
+.hero h1 { font-size: 3.5rem; }
+.hero h2 { font-size: 2rem; font-weight: 300; margin-bottom: 30px; }
+.hero .author { font-size: 1.2rem; opacity: 0.9; }
+.hero .date { font-size: 1rem; opacity: 0.7; }
+
+/* Imágenes */
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.img-center {
+    display: block;
+    margin: 2rem auto;
+    max-width: 600px;
+}
+
+/* Tarjetas y Listas */
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    border-top: 4px solid var(--primary-color);
+}
+
+.card ul {
+    list-style-type: none;
+    margin-top: 15px;
+}
+
+.card ul li {
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.feature-list {
+    list-style: none;
+    margin-top: 20px;
+}
+
+.feature-list li {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    padding-left: 30px;
+    position: relative;
+}
+
+.feature-list li::before {
+    content: '✓';
+    color: var(--primary-color);
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+}
